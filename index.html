@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BlurDock — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --badge-bg: #eff6ff;
+      --badge-text: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --badge-bg: #172554;
+        --badge-text: #93c5fd;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-left: 14px;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 28px 22px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 1.12rem;
+      line-height: 1.35;
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .meta {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+    .meta strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 5px;
+    }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    @media (max-width: 600px) {
+      section { padding: 20px 18px 16px; }
+      h1 { font-size: 1.4rem; }
+      nav a { margin-left: 0; margin-right: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span>BlurDock</span>
+        <span class="badge">100% Offline</span>
+      </div>
+      <nav aria-label="Language switch">
+        <a href="#en">English</a>
+        <a href="#ru">Русский</a>
+      </nav>
+    </header>
+
+    <section id="en" lang="en">
+      <h1>Privacy Policy for BlurDock</h1>
+      <div class="meta">
+        <div><strong>Effective Date:</strong> 2026-12-30</div>
+        <div><strong>Application:</strong> BlurDock (<code>com.blurdock.app</code>)</div>
+        <div><strong>Developer:</strong> BlurDock</div>
+        <div><strong>Contact Email:</strong> <a href="mailto:appsbuild361@gmail.com">appsbuild361@gmail.com</a></div>
+      </div>
+
+      <h2>1. Overview</h2>
+      <p><strong>BlurDock</strong> is built with a strict <em>Privacy First</em> architecture and operates <strong>100% offline on your device</strong>. We do not collect, store, transmit to external servers, or sell your photos, documents, recognized text, or any personal information.</p>
+
+      <h2>2. Data Collection</h2>
+      <p><strong>We collect zero user data.</strong></p>
+      <ul>
+        <li>BlurDock does <strong>not</strong> collect personal information, device identifiers, location data, usage analytics, or diagnostic telemetry.</li>
+        <li>BlurDock contains <strong>no</strong> third-party advertising SDKs, analytics SDKs, or cloud crash-reporting tools.</li>
+        <li>No account, registration, or sign-in is required.</li>
+      </ul>
+
+      <h2>3. Strict Offline Architecture &amp; No Cloud Backup</h2>
+      <ul>
+        <li>Network permissions (<code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code>) are explicitly removed from the application manifest using <code>tools:node="remove"</code>. The app is technically incapable of sending or receiving data over the internet.</li>
+        <li>Android cloud backup and device-to-device data transfer are explicitly disabled via <code>android:allowBackup="false"</code> and <code>android:dataExtractionRules</code>.</li>
+      </ul>
+
+      <h2>4. Screen Protection</h2>
+      <p>While loading or editing a document, BlurDock enables Android's <code>FLAG_SECURE</code> window flag (and disables Recents screenshots on Android 13+) to help prevent unredacted documents from appearing in the app switcher preview or screen recordings. On the home screen, the flag is cleared.</p>
+
+      <h2>5. On-Device Image Processing &amp; Storage</h2>
+      <ul>
+        <li><strong>Importing Photos:</strong> BlurDock accesses only the specific image you select through the Android System Photo Picker, send via the Android Share menu (<code>content://</code> URIs with MIME type <code>image/*</code>), or capture via the system camera. It does not request broad access to your entire gallery. Original gallery files and your system camera app remain managed by Android outside BlurDock.</li>
+        <li><strong>Local Bundled OCR:</strong> Text recognition runs entirely on-device using bundled offline models (<code>Tesseract4Android</code> with <code>rus</code> and <code>eng</code> models). No models are downloaded from the internet. Recognized text is never stored in databases or history and is never written to system logs.</li>
+        <li><strong>Temporary Cache:</strong> Temporary files may be written to the app's private cache (<code>cacheDir/camera/</code> or <code>cacheDir/shared/</code>) strictly to receive a photo from the system camera or share a redacted copy via <code>FileProvider</code>. Camera temp files are deleted immediately after decoding, and temporary share/camera directories are cleaned on cold start, when returning to the home screen, and when the session ends.</li>
+        <li><strong>Export &amp; Metadata Removal:</strong> Redacted copies are saved to <code>Pictures/BlurDock</code> only when you explicitly tap <em>Save</em> (using neutral filenames such as <code>IMG_&lt;hex&gt;.jpg</code> without the app name or local timestamp). Applied masks are permanently baked into pixels, and EXIF/GPS/XMP/COM metadata segments are stripped from exported JPEG files. Original images in your gallery are never modified or deleted.</li>
+      </ul>
+
+      <h2>6. Third-Party Sharing</h2>
+      <p>BlurDock never shares data with third parties automatically. Only when you explicitly tap <em>Share</em> does Android's system share sheet pass the redacted, metadata-stripped image to the app you choose (such as a messenger or email client), whose own privacy policy then applies.</p>
+
+      <h2>7. App Stores</h2>
+      <p>Distribution platforms (such as Google Play) may independently collect technical installation or update information in accordance with their own privacy policies. The developer of BlurDock does not receive your photos or document contents.</p>
+
+      <h2>8. Children's Privacy</h2>
+      <p>Because BlurDock collects no data from any users, it does not collect personal information from children.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy if application functionality changes. The latest version will always be published at this URL with the updated effective date.</p>
+
+      <h2>10. Contact</h2>
+      <p>If you have any questions about BlurDock or this Privacy Policy, please contact us at <a href="mailto:appsbuild361@gmail.com">appsbuild361@gmail.com</a>.</p>
+    </section>
+
+    <section id="ru" lang="ru">
+      <h1>Политика конфиденциальности приложения BlurDock</h1>
+      <div class="meta">
+        <div><strong>Дата вступления в силу:</strong> 30.12.2026</div>
+        <div><strong>Приложение:</strong> BlurDock (<code>com.blurdock.app</code>)</div>
+        <div><strong>Разработчик:</strong> BlurDock</div>
+        <div><strong>Контактный email:</strong> <a href="mailto:appsbuild361@gmail.com">appsbuild361@gmail.com</a></div>
+      </div>
+
+      <h2>1. Общие положения</h2>
+      <p>Приложение <strong>BlurDock</strong> создано по принципу <em>Privacy First</em> и работает <strong>полностью офлайн на вашем устройстве</strong>. Мы не собираем, не храним, не передаём на внешние серверы и не продаём ваши фотографии, документы, распознанный текст или какие-либо персональные данные.</p>
+
+      <h2>2. Какие данные собирает приложение</h2>
+      <p><strong>Никаких.</strong></p>
+      <ul>
+        <li>BlurDock <strong>не собирает</strong> персональные данные, идентификаторы устройств, геолокацию, аналитику использования или телеметрию.</li>
+        <li>В приложении <strong>отсутствуют</strong> сторонние рекламные SDK, аналитика и облачные системы сбора отчётов о сбоях.</li>
+        <li>Регистрация, вход и создание учётной записи не требуются.</li>
+      </ul>
+
+      <h2>3. Строгий офлайн-режим и отключение облачных бэкапов</h2>
+      <ul>
+        <li>Сетевые разрешения (<code>android.permission.INTERNET</code> и <code>android.permission.ACCESS_NETWORK_STATE</code>) принудительно удалены из манифеста приложения директивой <code>tools:node="remove"</code>. Приложение технически не может отправлять или получать данные через интернет.</li>
+        <li>Облачное резервное копирование Android и перенос данных между устройствами отключены с помощью <code>android:allowBackup="false"</code> и <code>android:dataExtractionRules</code>.</li>
+      </ul>
+
+      <h2>4. Защита экрана</h2>
+      <p>Во время загрузки и редактирования документа BlurDock включает системный флаг <code>FLAG_SECURE</code> (и отключает превью в списке недавних приложений на Android 13+), чтобы снизить риск попадания незамазанных документов в миниатюры Recents или запись экрана. На главном экране флаг снимается.</p>
+
+      <h2>5. Локальная обработка изображений и хранение</h2>
+      <ul>
+        <li><strong>Импорт изображений:</strong> BlurDock получает доступ только к конкретному файлу, который вы сами выбрали через системный Android Photo Picker, передали через меню «Поделиться» (схема <code>content://</code>, тип <code>image/*</code>) или сняли системной камерой. Широкий доступ ко всей галерее не запрашивается. Исходные файлы в галерее и системная камера остаются под управлением Android вне BlurDock.</li>
+        <li><strong>Встроенный офлайн OCR:</strong> распознавание текста выполняется исключительно на устройстве с помощью вшитых локальных моделей (<code>Tesseract4Android</code>, языки <code>rus</code> и <code>eng</code>) без докачки файлов из сети. Распознанный текст не сохраняется в БД или историю и никогда не попадает в системные логи.</li>
+        <li><strong>Временный кэш:</strong> временные файлы могут создаваться в приватном кэше приложения (<code>cacheDir/camera/</code> или <code>cacheDir/shared/</code>) только для приёма снимка от системной камеры и передачи готовой копии через <code>FileProvider</code>. Временные файлы камеры удаляются сразу после декодирования, а оба каталога очищаются при холодном старте, возврате на главный экран и завершении сессии.</li>
+        <li><strong>Экспорт и очистка метаданных:</strong> обработанная копия сохраняется в папку <code>Pictures/BlurDock</code> только по вашему нажатию <em>«Сохранить»</em> под нейтральным именем (например, <code>IMG_&lt;hex&gt;.jpg</code> без названия приложения и локального времени). Маски необратимо впекаются в пиксели, а сегменты EXIF/GPS/XMP/COM удаляются из итогового JPEG. Исходное фото в галерее не изменяется и не удаляется.</li>
+      </ul>
+
+      <h2>6. Передача данных третьим лицам</h2>
+      <p>BlurDock не передаёт данные третьим лицам автоматически. Только когда вы сами нажимаете <em>«Поделиться»</em>, системное меню Android передаёт уже обработанный файл без метаданных в выбранное вами приложение (например, мессенджер или почту), после чего действует политика конфиденциальности этого приложения.</p>
+
+      <h2>7. Магазины приложений</h2>
+      <p>Площадки распространения (например, Google Play) могут самостоятельно собирать технические данные об установке или обновлениях согласно собственной политике конфиденциальности. Разработчик BlurDock не получает доступ к вашим фото или содержимому документов.</p>
+
+      <h2>8. Конфиденциальность детей</h2>
+      <p>Поскольку BlurDock не собирает данные пользователей, приложение не собирает персональные данные детей.</p>
+
+      <h2>9. Изменения политики</h2>
+      <p>Настоящая Политика конфиденциальности может обновляться при изменении функциональности приложения. Актуальная версия всегда публикуется по этому адресу с указанием даты обновления.</p>
+
+      <h2>10. Контакты</h2>
+      <p>По всем вопросам о работе BlurDock и настоящей Политике конфиденциальности пишите на <a href="mailto:appsbuild361@gmail.com">appsbuild361@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 BlurDock &middot; <code>com.blurdock.app</code> &middot; Zero data collection
+    </footer>
+  </div>
+</body>
+</html>
